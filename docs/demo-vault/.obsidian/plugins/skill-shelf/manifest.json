@@ -1,0 +1,10 @@
+{
+  "id": "skill-shelf",
+  "name": "Skill Shelf",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Drag skills onto agents. A small board that keeps each agent note and its skill list in sync, with a warning when an agent holds too many skills.",
+  "author": "sebnito",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

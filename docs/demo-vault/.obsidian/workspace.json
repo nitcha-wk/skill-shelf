@@ -1,0 +1,214 @@
+{
+  "main": {
+    "id": "c621fc2f333c464f",
+    "type": "split",
+    "children": [
+      {
+        "id": "0791ae9a6cef881b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f0c18d774e8f0353",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/sebnito/Documents/GitHub/skill-shelf/README.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c19249558c3ddc3d",
+    "type": "split",
+    "children": [
+      {
+        "id": "7456cafb3ca63d7b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "efe583b7e2f85c37",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "3888d6a632684892",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byRelevance"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "8f3755d1480f1e2d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e3aac21770e36f96",
+    "type": "split",
+    "children": [
+      {
+        "id": "a967c6bda195cc25",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8cafa9d91183a141",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "file:/Users/sebnito/Documents/GitHub/skill-shelf/README.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "469c9efbe2a8ca09",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "file:/Users/sebnito/Documents/GitHub/skill-shelf/README.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "5c50d356dd4e9922",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "20e68173ea285bb4",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "069c4dc0a5c9f099",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "file:/Users/sebnito/Documents/GitHub/skill-shelf/README.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "127dd711f4d9a58f",
+            "type": "leaf",
+            "state": {
+              "type": "skill-shelf-view",
+              "state": {},
+              "icon": "library",
+              "title": "Skill Shelf"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "skill-shelf:Open Skill Shelf": false
+    }
+  },
+  "active": "f0c18d774e8f0353",
+  "lastOpenFiles": [
+    "Skills/backups/SKILL.md",
+    "Skills/calendar-booking/SKILL.md",
+    "Skills/link-checking/SKILL.md",
+    "Skills/proofreading/SKILL.md",
+    "Agents/Ada.md",
+    "Skills/summarising/SKILL.md"
+  ]
+}
